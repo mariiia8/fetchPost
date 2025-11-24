@@ -1,0 +1,15 @@
+{
+  "name": "fetchpost",
+  "version": "1.0.0",
+  "main": "api.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
